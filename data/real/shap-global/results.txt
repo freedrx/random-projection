@@ -1,0 +1,23 @@
+IRIS:
+    SHAP[RF100,depth=None,f=1,kSII,o1,mean,knee]: Estimated intrinsic dimension = 2
+    SHAP[RF100,depth=None,f=1,kSII,o1,median,knee]: Estimated intrinsic dimension = 2
+    SHAP[RF100,depth=None,f=1,kSII,o1,mean,energy0.90]: Estimated intrinsic dimension = 2
+    SHAP[RF100,depth=None,f=1,kSII,o1,median,energy0.90]: Estimated intrinsic dimension = 3
+
+PIMA:
+    SHAP[RF100,depth=None,f=1,kSII,o1,mean,knee]: Estimated intrinsic dimension = 2
+    SHAP[RF100,depth=None,f=1,kSII,o1,median,knee]: Estimated intrinsic dimension = 2
+    SHAP[RF100,depth=None,f=1,kSII,o1,mean,energy0.90]: Estimated intrinsic dimension = 4
+    SHAP[RF100,depth=None,f=1,kSII,o1,median,energy0.90]: Estimated intrinsic dimension = 4
+    ​
+Solar:
+    SHAP[RF100,depth=None,f=1,kSII,o1,mean,knee]: Estimated intrinsic dimension = 4
+    SHAP[RF100,depth=None,f=1,kSII,o1,median,knee]: Estimated intrinsic dimension = 3
+    SHAP[RF100,depth=None,f=1,kSII,o1,mean,energy0.90]: Estimated intrinsic dimension = 12
+    SHAP[RF100,depth=None,f=1,kSII,o1,median,energy0.90]: Estimated intrinsic dimension = 12
+
+Abalone:
+    SHAP[RF100,depth=None,f=1,kSII,o1,mean,knee]: Estimated intrinsic dimension = 2
+    SHAP[RF100,depth=None,f=1,kSII,o1,median,knee]: Estimated intrinsic dimension = 3
+    SHAP[RF100,depth=None,f=1,kSII,o1,mean,energy0.90]: Estimated intrinsic dimension = 6
+    SHAP[RF100,depth=None,f=1,kSII,o1,median,energy0.90]: Estimated intrinsic dimension = 4

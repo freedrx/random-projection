@@ -1,0 +1,77 @@
+IRIS:
+    architecture: [32, 16]
+    original: 0.9467 ± 0.0542 | macro-F1 0.9469 ± 0.0538
+    
+    PCA baseline (90% variance): 0.9133 ± 0.0618 | macro-F1 0.9129 ± 0.0621
+    RP:
+        components: 2
+            Random Projection (n_components=2) Aggregated Accuracy over 10 runs: 0.8393 ± 0.1032 | macro-F1 0.8380 ± 0.1031 ===
+            IRIS Random Projection Ensemble (n_components=2, models=10) CV Accuracy: 0.9600 ± 0.0389 | macro-F1 0.9599 ± 0.0389 ===
+
+        components 3:
+            === Random Projection (n_components=3) Aggregated Accuracy over 10 runs: 0.8993 ± 0.0810 | macro-F1 0.8991 ± 0.0813===
+            === IRIS Random Projection Ensemble (n_components=3, models=10) CV Accuracy: 0.9467 ± 0.0542 | macro-F1 0.9469 ± 0.0538 ===
+
+PIMA:      
+    original: 0.6980 ± 0.0190 | F1 0.5493 ± 0.0325
+    architecture:[64, 16, 8]
+    
+    PCA (90% variance): 0.7173 ± 0.0343 | F1 0.5550 ± 0.0855
+    RP:
+        components: 2 
+            Separate:= Random Projection (n_components=2) Aggregated Accuracy over 10 runs: 0.6640 ± 0.0202 | F1 0.4411 ± 0.0693 ===
+            Ensemble: === Random Projection Ensemble (n_components=2, models=10) CV Accuracy: 0.7174 ± 0.0123 | F1 0.4223 ± 0.0402 ===
+
+        components: 4
+            === Random Projection (n_components=4) Aggregated Accuracy over 10 runs: 0.6908 ± 0.0217 | F1 0.5369 ± 0.0347 ===
+            Ensemble: Random Projection Ensemble (n_components=4, models=10) CV Accuracy: 0.7487 ± 0.0201 | F1 0.6071 ± 0.0263 ===
+
+        components: 6
+            Random Projection (n_components=6) Aggregated Accuracy over 10 runs: 0.7082 ± 0.0183 | F1 0.5783 ± 0.0312===
+            === Random Projection Ensemble (n_components=6, models=10) CV Accuracy: 0.7421 ± 0.0236 | F1 0.6194 ± 0.0318 ===
+
+Sonar:
+    original: 0.8655 ± 0.0354 | F1 0.8759 ± 0.0333
+    architecture: [128, 16]
+    
+    PCA (90% variance): 0.8317 ± 0.0216 | F1 0.8426 ± 0.0222
+    RP:
+        components: 13
+            === Random Projection (n_components=13) Aggregated Accuracy over 10 runs: 0.7659 ± 0.0369 | F1 0.7803 ± 0.0351 ===
+            === Random Projection Ensemble (n_components=13, models=10) CV Accuracy: 0.8463 ± 0.0383 | F1 0.8512 ± 0.0396 ===
+
+        components: 4  
+            === Random Projection (n_components=4) Aggregated Accuracy over 10 runs: 0.6549 ± 0.0281 | F1 0.6754 ± 0.0291 ===
+            === Random Projection Ensemble (n_components=4, models=10) CV Accuracy: 0.7690 ± 0.0625 | F1 0.7896 ± 0.0510 ===
+        
+        components: 9
+            === Random Projection (n_components=9) Aggregated Accuracy over 10 runs: 0.7523 ± 0.0325 | F1 0.7656 ± 0.0324 ===
+            === Random Projection Ensemble (n_components=9, models=10) CV Accuracy: 0.8415 ± 0.0416 | F1 0.8483 ± 0.0482 ===
+
+        componet: 11
+            === Random Projection (n_components=11) Aggregated Accuracy over 10 runs: 0.7769 ± 0.0436 | F1 0.7916 ± 0.0420 ===
+            === Random Projection Ensemble (n_components=11, models=10) CV Accuracy: 0.8846 ± 0.0325 | F1 0.8918 ± 0.0331 ===
+
+
+Abelone: 
+    original: 0.7058 ± 0.0107 | macro-F1 0.6958 ± 0.0111
+    architecture: [128, 16]
+    PCA: \Abalone PCA (90% variance): 0.6414 ± 0.0141 | macro-F1 0.5846 ± 0.0315
+
+    components: 3
+        === Random Projection (n_components=3) Aggregated Accuracy over 10 runs: 0.6518 ± 0.0162 | macro-F1 0.6157 ± 0.0333===
+        === Random Projection Ensemble (n_components=3, models=10) CV Accuracy: 0.6833 ± 0.0135 | macro-F1 0.6496 ± 0.0158===
+
+
+    components: 6
+        === Random Projection (n_components=6) Aggregated Accuracy over 10 runs: 0.6832 ± 0.0112 | macro-F1 0.6652 ± 0.0151 ===
+        === Random Projection Ensemble (n_components=6, models=10) CV Accuracy: 0.6969 ± 0.0083 | macro-F1 0.6803 ± 0.0113===
+
+    components: 8
+        === Random Projection (n_components=8) Aggregated Accuracy over 10 runs: 0.6908 ± 0.0050 | macro-F1 0.6767 ± 0.0070 ===
+        === Random Projection Ensemble (n_components=8, models=10) CV Accuracy: 0.7012 ± 0.0069 | macro-F1 0.6873 ± 0.0078 ===
+
+
+
+
+

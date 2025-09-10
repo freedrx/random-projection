@@ -1,0 +1,90 @@
+IRIS:
+    SHAP-DCI[Fisher]: Estimated intrinsic dimension = 2
+    SHAP-DCI[IntraInter]: Estimated intrinsic dimension = 2
+    SHAP-DCI[L1]: for binary only
+
+PIMA:
+    SHAP-DCI[Fisher] [seed=15440]: 6
+    SHAP-DCI[Fisher] [seed=682351]: 6
+    SHAP-DCI[Fisher] [seed=592947]: 5
+    SHAP-DCI[Fisher] [seed=53821]: 4
+    SHAP-DCI[Fisher] [seed=909086]: 7
+    SHAP-DCI[IntraInter] [seed=15440]: 2
+    SHAP-DCI[IntraInter] [seed=682351]: 2
+    SHAP-DCI[IntraInter] [seed=592947]: 4
+    SHAP-DCI[IntraInter] [seed=53821]: 2
+    SHAP-DCI[IntraInter] [seed=909086]: 2
+    SHAP-DCI[L1] [seed=15440]: 5
+    SHAP-DCI[L1] [seed=682351]: 5
+    SHAP-DCI[L1] [seed=592947]: 5
+    SHAP-DCI[L1] [seed=53821]: 4
+    SHAP-DCI[L1] [seed=909086]: 4
+
+    --- Aggregated intrinsic dimension estimates ---
+    SHAP-DCI[Fisher]: mean=5.60, median=6.00, runs=[6, 6, 5, 4, 7]
+    SHAP-DCI[IntraInter]: mean=2.40, median=2.00, runs=[2, 2, 4, 2, 2]
+    SHAP-DCI[L1]: mean=4.60, median=5.00, runs=[5, 5, 5, 4, 4]
+
+Sonar:
+    SHAP-DCI[Fisher] [seed=102369]: 10
+    SHAP-DCI[Fisher] [seed=96379]: 21
+    SHAP-DCI[Fisher] [seed=885437]: 2
+    SHAP-DCI[Fisher] [seed=419210]: 9
+    SHAP-DCI[Fisher] [seed=115150]: 12
+    SHAP-DCI[Fisher] [seed=987693]: 3
+    SHAP-DCI[Fisher] [seed=991495]: 6
+    SHAP-DCI[Fisher] [seed=179877]: 8
+    SHAP-DCI[Fisher] [seed=521421]: 3
+    SHAP-DCI[Fisher]: mean=8.30, median=8.50, runs=[10, 21, 2, 9, 12, 3, 6, 8, 3, 9]
+
+    SHAP-DCI[IntraInter] [seed=508207]: 3
+    SHAP-DCI[IntraInter] [seed=62466]: 4
+    SHAP-DCI[IntraInter] [seed=605136]: 3
+    SHAP-DCI[IntraInter] [seed=209632]: 4
+    SHAP-DCI[IntraInter] [seed=422122]: 2
+    SHAP-DCI[IntraInter] [seed=299332]: 4
+    SHAP-DCI[IntraInter] [seed=927302]: 2
+    SHAP-DCI[IntraInter] [seed=910057]: 3
+    SHAP-DCI[IntraInter] [seed=697460]: 2
+    SHAP-DCI[IntraInter] [seed=316550]: 8
+
+    --- Aggregated intrinsic dimension estimates ---
+    SHAP-DCI[IntraInter]: mean=3.50, median=3.00, runs=[3, 4, 3, 4, 2, 4, 2, 3, 2, 8]    
+
+
+    SHAP-DCI[L1] [seed=15440]: 2
+    SHAP-DCI[L1] [seed=682351]: 4
+    SHAP-DCI[L1] [seed=592947]: 2
+    SHAP-DCI[L1] [seed=53821]: 2
+    SHAP-DCI[L1] [seed=909086]: 5
+    SHAP-DCI[L1] [seed=220359]: 3
+    SHAP-DCI[L1] [seed=255089]: 5
+    SHAP-DCI[L1] [seed=184371]: 2
+    SHAP-DCI[L1] [seed=333616]: 4
+    SHAP-DCI[L1] [seed=175905]: 2
+    SHAP-DCI[L1]: mean=3.10, median=2.50, runs=[2, 4, 2, 2, 5, 3, 5, 2, 4, 2]
+
+Abelone:
+    SHAP-DCI[Fisher] [seed=15440]: 6
+    SHAP-DCI[Fisher] [seed=682351]: 9
+    SHAP-DCI[Fisher] [seed=592947]: 9
+    SHAP-DCI[Fisher] [seed=53821]: 7
+    SHAP-DCI[Fisher] [seed=909086]: 8
+    SHAP-DCI[Fisher] [seed=220359]: 9
+    SHAP-DCI[Fisher] [seed=255089]: 6
+    SHAP-DCI[Fisher] [seed=184371]: 7
+    SHAP-DCI[Fisher] [seed=333616]: 6
+    SHAP-DCI[Fisher] [seed=175905]: 9
+    SHAP-DCI[Fisher] average: 7.63 (rounded to 2 decimals)
+
+    SHAP-DCI[IntraInter] [seed=15440]: 4
+    SHAP-DCI[IntraInter] [seed=682351]: 2
+    SHAP-DCI[IntraInter] [seed=592947]: 3
+    SHAP-DCI[IntraInter] [seed=53821]: 2
+    SHAP-DCI[IntraInter] [seed=909086]: 3
+    SHAP-DCI[IntraInter] [seed=220359]: 2
+    SHAP-DCI[IntraInter] [seed=255089]: 3
+    SHAP-DCI[IntraInter] [seed=184371]: 2
+    SHAP-DCI[IntraInter] [seed=333616]: 4
+    SHAP-DCI[IntraInter] [seed=175905]: 2
+    SHAP-DCI[IntraInter] average: 2.70
